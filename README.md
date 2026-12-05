@@ -9,26 +9,26 @@
 
 ##  Навигация
 ###  01. EDA
-- **[EDA](data-practice-snippets/EDA/)** - **Разведочный анализ на датасете Human Activity Recognition: очистка, анализ пропусков и выбросов, описательные статистики и визуализация взаимосвязей (Pandas, Seaborn, Matplotlib).**
+- **[EDA](EDA/EDA.ipynb)** - **Разведочный анализ на датасете Human Activity Recognition: очистка, анализ пропусков и выбросов, описательные статистики и визуализация взаимосвязей (Pandas, Seaborn, Matplotlib).**
 
 ***Результат:*** Выявление пороговых правил, дающих ~75% accuracy без сложных моделей.
 
 ***Инструменты:*** Pandas, NumPy, Matplotlib, Seaborn, Plotly, Scikit-learn (t-SNE).
 
 ###  02. ML
-- **[gradient_descent](ML/gradient_descent/)** - **Реализация линейной регрессии и стохастического градиентного спуска (SGD) с нуля на `NumPy`.**
+- **[gradient_descent](ML/gradient_descent.ipynb)** - **Реализация линейной регрессии и стохастического градиентного спуска (SGD) с нуля на `NumPy`.**
 
 ***Результат:*** Внедрение L2-регуляризации и Huber Loss снизило ошибку на тесте на 25% по сравнению с базовой MSE.
 
 ***Инструменты:*** NumPy, Matplotlib, Scikit-learn (только для метрик и предобработки).
 
-- **[trees](ML/trees/)** - **Реализация дерева решений с поддержкой категориальных признаков и обработкой пропусков.**
+- **[trees](ML/trees.ipynb)** - **Реализация дерева решений с поддержкой категориальных признаков и обработкой пропусков.**
 
 ***Результат:*** Переход от одиночного дерева (AUC-ROC 0.76) к Random Forest (AUC-ROC 0.81) на датасете Pima Indians.
 
 ***Инструменты:*** NumPy, Scikit-learn (только для базовых моделей-ориентиров и метрик).
 
-- **[clustering_and_boosting](ML/clustering_and_boosting/)** - **Сравнение XGBoost, CatBoost и LightGBM на задаче регрессии (DS Salaries) + кластеризация музыкальных предпочтений.**
+- **[clustering_and_boosting](ML/clustering.ipynb)** - **Сравнение XGBoost, CatBoost и LightGBM на задаче регрессии (DS Salaries) + кластеризация музыкальных предпочтений.**
 
 ***Результат:*** LightGBM показал скорость обучения в 7.5 раз выше CatBoost при сопоставимом качестве.
 
@@ -36,13 +36,13 @@
 
 ###  03. DL
 
-- **[face_verification](DL/face_verification/)** **- Метрическое обучение на PyTorch: кастомный `Triplet Loss` и сэмплер для балансировки пар.**
+- **[face_verification](DL/face_verification.ipynb)** **- Метрическое обучение на PyTorch: кастомный `Triplet Loss` и сэмплер для балансировки пар.**
 
 ***Результат:*** AUC-ROC 0.94 за счет добавления BatchNorm и Dropout.
 
 ***Инструменты:*** PyTorch, Torchvision, Pandas, Matplotlib.
 
-- **[fully_connected_nets](DL/fully_connected_nets/)** - **Предсказание года выпуска песни (YearPredictionMSD).**
+- **[fully_connected_nets](DL/fully_connected_nets.ipynb)** - **Предсказание года выпуска песни (YearPredictionMSD).**
 
 ***Результат:*** Снижение RMSE с 9.47 (Ridge) до 8.67 за счет нормализации таргета и регуляризации MLP.
 
